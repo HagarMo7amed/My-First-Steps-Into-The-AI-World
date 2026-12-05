@@ -1,4 +1,4 @@
-# My First Steps to AI World 🚀
+# My First Steps Into The AI World 🚀
 
 Welcome to my coding journey! 
 I am a first-year IT student at Delta Technological University, and this repository documents my first steps in programming, problem-solving, and exploring the world of Artificial Intelligence.
